@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vote Sunday (S2259) — Wa Youth Community Impact Challenge 2026</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #090d16;
+      color: #f8fafc;
+      margin: 0;
+      padding: 20px 14px 44px;
+      display: flex;
+      justify-content: center;
+    }
+    .container { width: 100%; max-width: 470px; }
+    .hero {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-block;
+      background: #facc15;
+      color: #090d16;
+      font-weight: 800;
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+    }
+    h1 { font-size: 21px; margin: 10px 0 6px; line-height: 1.3; }
+    .hero p { font-size: 13.5px; color: #cbd5e1; margin: 0; line-height: 1.5; }
+
+    .nominee-card {
+      background: #111827;
+      border: 1.5px solid #22c55e;
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .nominee-top { display: flex; justify-content: space-between; align-items: center; }
+    .nominee-name { font-size: 19px; font-weight: 800; color: #fff; }
+    .code-tag {
+      background: #22c55e;
+      color: #052e16;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 13px;
+      margin-left: 6px;
+    }
+    .votes-pill {
+      background: rgba(250, 204, 21, 0.14);
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      color: #facc15;
+      font-weight: 800;
+      font-size: 13px;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .project-title { font-weight: 700; color: #38bdf8; margin: 8px 0 5px; font-size: 14.5px; }
+    .story { font-size: 13px; color: #cbd5e1; margin: 0; line-height: 1.5; }
+
+    .panel {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .section-title {
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #94a3b8;
+      margin: 0 0 8px;
+      font-weight: 700;
+    }
+    .bundles {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin: 8px 0 12px;
+    }
+    .bundle-btn {
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid #334155;
+      padding: 10px 4px;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 13px;
+    }
+    .bundle-btn:hover, .bundle-btn.selected {
+      border-color: #facc15;
+      color: #facc15;
+    }
+
+    label { display: block; font-size: 12.5px; color: #cbd5e1; margin-top: 10px; }
+    input {
+      width: 100%;
+      padding: 11px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: 1px solid #334155;
+      background: #0f172a;
+      color: #fff;
+      font-size: 15px;
+    }
+
+    .momo-box {
+      background: #0f172a;
+      border: 1px dashed #facc15;
+      border-radius: 10px;
+      padding: 14px;
+      margin-top: 14px;
+    }
+    .momo-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 6px;
+    }
+    .momo-num {
+      font-size: 20px;
+      font-weight: 800;
+      color: #facc15;
+      letter-spacing: 0.6px;
+    }
+    .copy-btn {
+      background: #334155;
+      color: #fff;
+      border: none;
+      padding: 7px 12px;
+      border-radius: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .copy-btn:hover { background: #475569; }
+    .step-list {
+      margin: 10px 0 0;
+      padding-left: 18px;
+      font-size: 13px;
+      color: #cbd5e1;
+      line-height: 1.65;
+    }
+
+    .wa-btn {
+      width: 100%;
+      margin-top: 16px;
+      padding: 14px;
+      background: #25D366;
+      color: #052e16;
+      font-weight: 800;
+      font-size: 15.5px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .wa-btn:hover { background: #1ebe5d; }
+    .note {
+      font-size: 12px;
+      color: #94a3b8;
+      text-align: center;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hero">
+      <span class="badge">GHS 5 = 1 VOTE • OFFICIAL CAMPAIGN</span>
+      <h1>Wa Youth Community Impact Challenge 2026</h1>
+      <p>Empowering young leaders, digital skills, and community growth across Wa and the Upper West Region.</p>
+    </div>
+
+    <div class="nominee-card">
+      <div class="nominee-top">
+        <div>
+          <span class="nominee-name">Sunday</span>
+          <span class="code-tag">S2259</span>
+        </div>
+        <div class="votes-pill">84 Votes</div>
+      </div>
+      <div class="project-title">Wa Youth Digital Skills & Community Growth Initiative</div>
+      <p class="story">
+        Championing youth self-reliance in Wa through free digital literacy workshops, student entrepreneurship mentorship, and cleaner neighborhood outreach. Every vote directly backs youth empowerment in our community.
+      </p>
+    </div>
+
+    <div class="panel">
+      <div class="section-title">1. Select Your Vote Boost</div>
+
+      <div class="bundles">
+        <button type="button" class="bundle-btn selected" onclick="setVotes(1, this)">1 Vote<br><small>GHS 5</small></button>
+        <button type="button" class="bundle-btn" onclick="setVotes(2, this)">2 Votes<br><small>GHS 10</small></button>
+        <button type="button" class="bundle-btn" onclick="setVotes(5, this)">5 Votes<br><small>GHS 25</small></button>
+        <button type="button" class="bundle-btn" onclick="setVotes(10, this)">10 Votes<br><small>GHS 50</small></button>
+      </div>
+
+      <label>Or Enter Custom Votes (GHS 5 per vote)</label>
+      <input type="number" id="votes" value="1" min="1" oninput="updateSummary()" />
+
+      <div class="momo-box">
+        <div style="font-size:13px; color:#cbd5e1;">2. Send <strong id="amountText" style="color:#22c55e;">GHS 5</strong> to MTN MoMo:</div>
+        <div class="momo-row">
+          <span class="momo-num">0593888501</span>
+          <button type="button" class="copy-btn" id="copyBtn" onclick="copyMomo()">Copy Number</button>
+        </div>
+        <ol class="step-list">
+          <li>Dial <strong>*170#</strong> → Transfer Money → MoMo User.</li>
+          <li>Enter <strong>0593888501</strong> and amount <strong><span id="stepAmount">GHS 5</span></strong>.</li>
+          <li>Enter Reference: <strong style="color:#facc15;">S2259</strong>.</li>
+          <li>Enter your MoMo Transaction ID below and confirm on WhatsApp.</li>
+        </ol>
+      </div>
+
+      <label>Your Name (Optional)</label>
+      <input type="text" id="voterName" placeholder="e.g. Abdul / Rahama" />
+
+      <label>MoMo Transaction ID (from your SMS)</label>
+      <input type="text" id="txId" placeholder="e.g. 29481038472" />
+
+      <button type="button" class="wa-btn" onclick="confirmOnWhatsApp()">
+        3. Confirm Vote for Sunday on WhatsApp
+      </button>
+      <div class="note">Your vote is verified and added to Sunday's total right after MoMo confirmation.</div>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = "233593888501";
+    const MOMO_NUMBER = "0593888501";
+    const NOMINEE_NAME = "Sunday";
+    const NOMINEE_CODE = "S2259";
+    const PRICE_PER_VOTE = 5;
+
+    function setVotes(count, btn) {
+      document.getElementById("votes").value = count;
+      document.querySelectorAll(".bundle-btn").forEach(b => b.classList.remove("selected"));
+      if (btn) btn.classList.add("selected");
+      updateSummary();
+    }
+
+    function updateSummary() {
+      const votes = Math.max(1, parseInt(document.getElementById("votes").value || "1"));
+      const totalGhs = votes * PRICE_PER_VOTE;
+      document.getElementById("amountText").innerText = GHS ${totalGhs};
+      document.getElementById("stepAmount").innerText = GHS ${totalGhs};
+    }
+
+    function copyMomo() {
+      navigator.clipboard.writeText(MOMO_NUMBER);
+      const btn = document.getElementById("copyBtn");
+      btn.innerText = "Copied!";
+      setTimeout(() => { btn.innerText = "Copy Number"; }, 2000);
+    }
+
+    function confirmOnWhatsApp() {
+      const votes = Math.max(1, parseInt(document.getElementById("votes").value || "1"));
+      const totalGhs = votes * PRICE_PER_VOTE;
+      const voterName = document.getElementById("voterName").value.trim() || "Supporter";
+      const txId = document.getElementById("txId").value.trim() || "Sent (see SMS)";
+
+      const message =
+        Hello! I just voted for ${NOMINEE_NAME}:\n +
+        • Campaign: Wa Youth Community Impact Challenge 2026\n +
+        • Nominee: ${NOMINEE_NAME} (${NOMINEE_CODE})\n +
+        • Votes: ${votes} Vote(s)\n +
+        • Amount Sent: GHS ${totalGhs}\n +
+        • MoMo Paid To: ${MOMO_NUMBER}\n +
+        • Transaction ID: ${txId}\n +
+        • Voter: ${voterName};
+
+      const url = https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)};
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
